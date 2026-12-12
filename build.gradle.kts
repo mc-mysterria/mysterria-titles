@@ -20,6 +20,9 @@ repositories {
     maven {
         url = uri("https://nexus.mysterria.net/repository/plugin-public/")
     }
+    maven {
+        url = uri("https://nexus.mysterria.net/repository/plugin-snapshots/")
+    }
 
     maven {
         url = uri("https://repo.codemc.io/repository/creatorfromhell/")
