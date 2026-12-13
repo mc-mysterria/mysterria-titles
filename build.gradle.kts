@@ -42,7 +42,7 @@ repositories {
 }
 
 dependencies {
-    compileOnly("io.papermc.paper:paper-api:26.3.build.+")
+    compileOnly("io.papermc.paper:paper-api:26.4.build.+")
 
     implementation("dev.rollczi:litecommands-bukkit:3.10.9")
     implementation("xyz.xenondevs.invui:invui:2.5.1")
@@ -80,7 +80,7 @@ tasks {
 
     runServer {
         dependsOn(syncNexo)
-        minecraftVersion("26.3")
+        minecraftVersion("26.4")
         jvmArgs("-Xms2G", "-Xmx2G", "-Dcom.mojang.eula.agree=true")
     }
 
