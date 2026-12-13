@@ -45,7 +45,7 @@ dependencies {
     compileOnly("io.papermc.paper:paper-api:26.4.build.+")
 
     implementation("dev.rollczi:litecommands-bukkit:3.10.9")
-    implementation("xyz.xenondevs.invui:invui:2.5.1")
+    implementation("xyz.xenondevs.invui:invui:2.6.0")
 
     compileOnly("dev.ua.ikeepcalm:circle-of-imagination-api:1.6.1-SNAPSHOT")
     compileOnly("me.clip:placeholderapi:2.12.2")
