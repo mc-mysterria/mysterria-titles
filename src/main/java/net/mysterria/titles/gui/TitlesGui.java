@@ -91,17 +91,22 @@ public class TitlesGui {
     private ItemStack titleItem(Title title) {
         List<Component> lore = new ArrayList<>(title.getDescription());
         lore.add(Component.empty());
+        boolean hasBonus = title.getBonus().getValue() > 0;
         if (!isUnlocked(title)) {
-            lore.add(line("When equipped: " + bonus(title), NamedTextColor.DARK_AQUA));
-            lore.add(Component.empty());
+            if (hasBonus) {
+                lore.add(line("When equipped: " + bonus(title), NamedTextColor.DARK_AQUA));
+                lore.add(Component.empty());
+            }
             lore.add(line("Locked", NamedTextColor.RED).append(line(" · " + title.getUnlockMethod().getHint(), NamedTextColor.GRAY)));
             if (title.getProgressRequired() > 0) {
                 lore.add(progress(title));
             }
             return item(Material.GRAY_DYE, LOCK, title.getDisplay(), lore);
         }
-        lore.add(line(bonus(title), NamedTextColor.AQUA));
-        lore.add(Component.empty());
+        if (hasBonus) {
+            lore.add(line(bonus(title), NamedTextColor.AQUA));
+            lore.add(Component.empty());
+        }
         if (isEquipped(title)) {
             lore.add(line("Equipped", NamedTextColor.GREEN));
             lore.add(line("Click to unequip", NamedTextColor.YELLOW));

@@ -39,6 +39,10 @@ HIGHLIGHT = (235, 235, 245)  # short of pure white, keeps text contrast at the b
 SWEEP_CYCLES = 2
 
 TITLES = {
+    "the_seeker": {
+        "text": "| THE SEEKER |",
+        "base": "#2FB5A0",  # teal, lobby treasure hunt
+    },
     "august_born": {
         "text": "| AUGUST BORN |",
         "base": "#A64CFF",  # light_purple
