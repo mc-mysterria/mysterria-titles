@@ -4,7 +4,7 @@ titles:
     description:
       - "<gray>Marked by the month the anniversary began."
     render-type: STATIC
-    nexo-texture: "%nexo_august_born%"
+    nexo-texture: "<glyph:august_born>"
     bonus:
       type: EXP_BOOST
       value: 0.03
@@ -19,7 +19,7 @@ titles:
     description:
       - "<gray>Given freely, remembered fondly."
     render-type: STATIC
-    nexo-texture: "%nexo_the_generous%"
+    nexo-texture: "<glyph:the_generous>"
     bonus:
       type: SATURATION_BOOST
       value: 0.03
@@ -35,7 +35,7 @@ titles:
       - "<gray>Stood by Mysterria through it all."
       - "<dark_gray>Automatically granted for claiming every Advent Calendar day."
     render-type: STATIC
-    nexo-texture: "%nexo_the_loyalist%"
+    nexo-texture: "<glyph:the_loyalist>"
     bonus:
       type: DEFENSE_BOOST
       value: 0.03
@@ -55,7 +55,7 @@ titles:
       - "<gray>Glimpsed something beyond the veil."
       - "<dark_gray>Automatically granted while you are a Beyonder."
     render-type: STATIC
-    nexo-texture: "%nexo_beyonder%"
+    nexo-texture: "<glyph:beyonder>"
     bonus:
       type: MAGIC_DAMAGE_BOOST
       value: 0.02
@@ -71,7 +71,7 @@ titles:
       - "<gray>Not quite mortal, not quite divine."
       - "<dark_gray>Automatically granted at Sequence 4 or higher."
     render-type: STATIC
-    nexo-texture: "%nexo_demigod%"
+    nexo-texture: "<glyph:demigod>"
     bonus:
       type: MAGIC_DEFENSE_BOOST
       value: 0.03
@@ -87,7 +87,7 @@ titles:
       - "<gray>Devotion made manifest."
       - "<dark_gray>Automatically granted at Sequence 3 or higher."
     render-type: STATIC
-    nexo-texture: "%nexo_saint%"
+    nexo-texture: "<glyph:saint>"
     bonus:
       type: MADNESS_REDUCTION
       value: 0.03
@@ -103,7 +103,7 @@ titles:
       - "<gray>Touched by wings unseen."
       - "<dark_gray>Automatically granted at Sequence 2 or higher."
     render-type: STATIC
-    nexo-texture: "%nexo_angel%"
+    nexo-texture: "<glyph:angel>"
     bonus:
       type: HEALING_BOOST
       value: 0.03
@@ -119,7 +119,7 @@ titles:
       - "<gray>First among the heavenly host."
       - "<dark_gray>Automatically granted at Sequence 1 or higher."
     render-type: STATIC
-    nexo-texture: "%nexo_archangel%"
+    nexo-texture: "<glyph:archangel>"
     bonus:
       type: MAGIC_DAMAGE_BOOST
       value: 0.04
@@ -135,7 +135,7 @@ titles:
       - "<gray>Worshipped, not merely admired."
       - "<dark_gray>Automatically granted at Sequence 0."
     render-type: STATIC
-    nexo-texture: "%nexo_deity%"
+    nexo-texture: "<glyph:deity>"
     bonus:
       type: MAGIC_DEFENSE_BOOST
       value: 0.05
@@ -150,7 +150,7 @@ titles:
     description:
       - "<gray>Mysterria's staunchest supporter."
     render-type: STATIC
-    nexo-texture: "%nexo_apex_patron%"
+    nexo-texture: "<glyph:apex_patron>"
     bonus:
       type: DAMAGE_BOOST
       value: 0.04
@@ -166,7 +166,7 @@ titles:
       - "<gray>There is no other quite like you."
       - "<dark_gray>Automatically granted while your uniqueness trait is active."
     render-type: STATIC
-    nexo-texture: "%nexo_unique%"
+    nexo-texture: "<glyph:unique>"
     bonus:
       type: FISHING_LUCK_BOOST
       value: 0.03
@@ -181,7 +181,7 @@ titles:
     description:
       - "<gray>Every rarity, accounted for."
     render-type: STATIC
-    nexo-texture: "%nexo_collectioner%"
+    nexo-texture: "<glyph:collectioner>"
     bonus:
       type: MOB_LOOT_BOOST
       value: 0.04
@@ -196,7 +196,7 @@ titles:
     description:
       - "<gray>Shines brighter than the rest."
     render-type: STATIC
-    nexo-texture: "%nexo_radiant%"
+    nexo-texture: "<glyph:radiant>"
     bonus:
       type: EXP_BOOST
       value: 0.05
@@ -211,7 +211,7 @@ titles:
     description:
       - "<gray>Watches over the flock, always."
     render-type: STATIC
-    nexo-texture: "%nexo_shepherd%"
+    nexo-texture: "<glyph:shepherd>"
     bonus:
       type: HEALING_BOOST
       value: 0.04
@@ -226,7 +226,7 @@ titles:
     description:
       - "<gray>Charts the course others follow."
     render-type: STATIC
-    nexo-texture: "%nexo_leader%"
+    nexo-texture: "<glyph:leader>"
     bonus:
       type: DAMAGE_BOOST
       value: 0.04
@@ -241,7 +241,7 @@ titles:
     description:
       - "<gray>Builds the world beneath your feet."
     render-type: STATIC
-    nexo-texture: "%nexo_developer%"
+    nexo-texture: "<glyph:developer>"
     bonus:
       type: DEFENSE_BOOST
       value: 0.04
@@ -256,7 +256,7 @@ titles:
     description:
       - "<gray>Answers to no one but the server itself."
     render-type: STATIC
-    nexo-texture: "%nexo_owner%"
+    nexo-texture: "<glyph:owner>"
     bonus:
       type: DEFENSE_BOOST
       value: 0.05
@@ -271,7 +271,7 @@ titles:
     description:
       - "<gray>Confirmed, trusted, beyond doubt."
     render-type: STATIC
-    nexo-texture: "%nexo_verified%"
+    nexo-texture: "<glyph:verified>"
     bonus:
       type: EXP_BOOST
       value: 0.02
@@ -287,7 +287,7 @@ titles:
       - "<gray>A threshold between what is and what could be."
       - "<dark_gray>Automatically granted while you walk the Door pathway."
     render-type: STATIC
-    nexo-texture: "%nexo_door%"
+    nexo-texture: "<glyph:door>"
     bonus:
       type: FALL_DAMAGE_REDUCTION
       value: 0.04
@@ -303,7 +303,7 @@ titles:
       - "<gray>Burns eternal, blinding all who look too long."
       - "<dark_gray>Automatically granted while you walk the Sun pathway."
     render-type: STATIC
-    nexo-texture: "%nexo_sun%"
+    nexo-texture: "<glyph:sun>"
     bonus:
       type: HEALING_BOOST
       value: 0.04
@@ -319,7 +319,7 @@ titles:
       - "<gray>Rules through strength, answers to none."
       - "<dark_gray>Automatically granted while you walk the Tyrant pathway."
     render-type: STATIC
-    nexo-texture: "%nexo_tyrant%"
+    nexo-texture: "<glyph:tyrant>"
     bonus:
       type: DAMAGE_BOOST
       value: 0.05
@@ -335,7 +335,7 @@ titles:
       - "<gray>Walks where wisdom fears to tread."
       - "<dark_gray>Automatically granted while you walk the Fool pathway."
     render-type: STATIC
-    nexo-texture: "%nexo_fool%"
+    nexo-texture: "<glyph:fool>"
     bonus:
       type: FISHING_LUCK_BOOST
       value: 0.04
@@ -351,7 +351,7 @@ titles:
       - "<gray>Faith made flesh, devotion made power."
       - "<dark_gray>Automatically granted while you walk the Priest pathway."
     render-type: STATIC
-    nexo-texture: "%nexo_priest%"
+    nexo-texture: "<glyph:priest>"
     bonus:
       type: MADNESS_REDUCTION
       value: 0.04
@@ -367,7 +367,7 @@ titles:
       - "<gray>Beauty and ruin, wound into one."
       - "<dark_gray>Automatically granted while you walk the Demoness pathway."
     render-type: STATIC
-    nexo-texture: "%nexo_demoness%"
+    nexo-texture: "<glyph:demoness>"
     bonus:
       type: MAGIC_DAMAGE_BOOST
       value: 0.04
@@ -383,7 +383,7 @@ titles:
       - "<gray>A flaw in the pattern that refuses to be fixed."
       - "<dark_gray>Automatically granted while you walk the Error pathway."
     render-type: STATIC
-    nexo-texture: "%nexo_error%"
+    nexo-texture: "<glyph:error>"
     bonus:
       type: DEFENSE_BOOST
       value: 0.03
@@ -399,7 +399,7 @@ titles:
       - "<gray>Sees what has not yet come to pass."
       - "<dark_gray>Automatically granted while you walk the Visionary pathway."
     render-type: STATIC
-    nexo-texture: "%nexo_visionary%"
+    nexo-texture: "<glyph:visionary>"
     bonus:
       type: POTION_DURATION_BOOST
       value: 0.04
@@ -415,7 +415,7 @@ titles:
       - "<gray>Fate bends where this path walks."
       - "<dark_gray>Automatically granted while you walk the Fortune pathway."
     render-type: STATIC
-    nexo-texture: "%nexo_fortune%"
+    nexo-texture: "<glyph:fortune>"
     bonus:
       type: MOB_LOOT_BOOST
       value: 0.04
@@ -431,7 +431,7 @@ titles:
       - "<gray>Suspended between sacrifice and revelation."
       - "<dark_gray>Automatically granted while you walk the Hanged pathway."
     render-type: STATIC
-    nexo-texture: "%nexo_hanged%"
+    nexo-texture: "<glyph:hanged>"
     bonus:
       type: HUNGER_DRAIN_REDUCTION
       value: 0.04
@@ -447,7 +447,7 @@ titles:
       - "<gray>Where no light dares to follow."
       - "<dark_gray>Automatically granted while you walk the Darkness pathway."
     render-type: STATIC
-    nexo-texture: "%nexo_darkness%"
+    nexo-texture: "<glyph:darkness>"
     bonus:
       type: KNOCKBACK_RESISTANCE_BOOST
       value: 0.04
@@ -463,7 +463,7 @@ titles:
       - "<gray>The standard by which others are measured."
       - "<dark_gray>Automatically granted while you walk the Paragon pathway."
     render-type: STATIC
-    nexo-texture: "%nexo_paragon%"
+    nexo-texture: "<glyph:paragon>"
     bonus:
       type: DEFENSE_BOOST
       value: 0.04
@@ -479,7 +479,7 @@ titles:
       - "<gray>Bound to the world beneath the sky."
       - "<dark_gray>Automatically granted while you walk the Sublunary pathway."
     render-type: STATIC
-    nexo-texture: "%nexo_sublunary%"
+    nexo-texture: "<glyph:sublunary>"
     bonus:
       type: SATURATION_BOOST
       value: 0.03
@@ -495,7 +495,7 @@ titles:
       - "<gray>Distills the impossible into the real."
       - "<dark_gray>Automatically granted while you walk the Condenser pathway."
     render-type: STATIC
-    nexo-texture: "%nexo_condenser%"
+    nexo-texture: "<glyph:condenser>"
     bonus:
       type: MAGIC_DEFENSE_BOOST
       value: 0.03
@@ -511,7 +511,7 @@ titles:
       - "<gray>A word spoken, and reality obeys."
       - "<dark_gray>Automatically granted while you walk the Edict pathway."
     render-type: STATIC
-    nexo-texture: "%nexo_edict%"
+    nexo-texture: "<glyph:edict>"
     bonus:
       type: DAMAGE_BOOST
       value: 0.03
@@ -527,7 +527,7 @@ titles:
       - "<gray>Order was only ever a suggestion."
       - "<dark_gray>Automatically granted while you walk the Chaos pathway."
     render-type: STATIC
-    nexo-texture: "%nexo_chaos%"
+    nexo-texture: "<glyph:chaos>"
     bonus:
       type: EXP_BOOST
       value: 0.03
@@ -543,7 +543,7 @@ titles:
       - "<gray>Truth and madness, indistinguishable in the fog."
       - "<dark_gray>Automatically granted while you walk the Chaosmist pathway."
     render-type: STATIC
-    nexo-texture: "%nexo_chaosmist%"
+    nexo-texture: "<glyph:chaosmist>"
     bonus:
       type: MAGIC_DEFENSE_BOOST
       value: 0.03
@@ -559,7 +559,7 @@ titles:
       - "<gray>The name that binds a bloodline together."
       - "<dark_gray>Automatically granted while you walk the Patriarch pathway."
     render-type: STATIC
-    nexo-texture: "%nexo_patriarch%"
+    nexo-texture: "<glyph:patriarch>"
     bonus:
       type: DEFENSE_BOOST
       value: 0.04
@@ -575,7 +575,7 @@ titles:
       - "<gray>The end that walks and speaks."
       - "<dark_gray>Automatically granted while you walk the Death pathway."
     render-type: STATIC
-    nexo-texture: "%nexo_death%"
+    nexo-texture: "<glyph:death>"
     bonus:
       type: DAMAGE_BOOST
       value: 0.05
@@ -591,7 +591,7 @@ titles:
       - "<gray>Dominion is not claimed, it is inherited."
       - "<dark_gray>Automatically granted while you walk the Emperor pathway."
     render-type: STATIC
-    nexo-texture: "%nexo_emperor%"
+    nexo-texture: "<glyph:emperor>"
     bonus:
       type: MAGIC_DEFENSE_BOOST
       value: 0.04
@@ -607,7 +607,7 @@ titles:
       - "<gray>Distant, cold, and always watching."
       - "<dark_gray>Automatically granted while you walk the Moon pathway."
     render-type: STATIC
-    nexo-texture: "%nexo_moon%"
+    nexo-texture: "<glyph:moon>"
     bonus:
       type: POTION_DURATION_BOOST
       value: 0.03
@@ -623,7 +623,7 @@ titles:
       - "<gray>Judgement rendered without hesitation."
       - "<dark_gray>Automatically granted while you walk the Justiciar pathway."
     render-type: STATIC
-    nexo-texture: "%nexo_justiciar%"
+    nexo-texture: "<glyph:justiciar>"
     bonus:
       type: DEFENSE_BOOST
       value: 0.04
@@ -639,7 +639,7 @@ titles:
       - "<gray>Stare long enough, and it stares back."
       - "<dark_gray>Automatically granted while you walk the Abyss pathway."
     render-type: STATIC
-    nexo-texture: "%nexo_abyss%"
+    nexo-texture: "<glyph:abyss>"
     bonus:
       type: MAGIC_DEFENSE_BOOST
       value: 0.05
@@ -655,7 +655,7 @@ titles:
       - "<gray>A shadow too large to step out from under."
       - "<dark_gray>Automatically granted while you walk the Giant pathway."
     render-type: STATIC
-    nexo-texture: "%nexo_giant%"
+    nexo-texture: "<glyph:giant>"
     bonus:
       type: KNOCKBACK_RESISTANCE_BOOST
       value: 0.05
@@ -671,7 +671,7 @@ titles:
       - "<gray>The origin from which all else grew."
       - "<dark_gray>Automatically granted while you walk the Mother pathway."
     render-type: STATIC
-    nexo-texture: "%nexo_mother%"
+    nexo-texture: "<glyph:mother>"
     bonus:
       type: SATURATION_BOOST
       value: 0.04
@@ -687,7 +687,7 @@ titles:
       - "<gray>Wisdom found only in solitude."
       - "<dark_gray>Automatically granted while you walk the Hermit pathway."
     render-type: STATIC
-    nexo-texture: "%nexo_hermit%"
+    nexo-texture: "<glyph:hermit>"
     bonus:
       type: HUNGER_DRAIN_REDUCTION
       value: 0.05
@@ -703,7 +703,7 @@ titles:
       - "<gray>Bound, yet never broken."
       - "<dark_gray>Automatically granted while you walk the Chained pathway."
     render-type: STATIC
-    nexo-texture: "%nexo_chained%"
+    nexo-texture: "<glyph:chained>"
     bonus:
       type: KNOCKBACK_RESISTANCE_BOOST
       value: 0.04
@@ -719,7 +719,7 @@ titles:
       - "<gray>Hunger with no bottom, and no end."
       - "<dark_gray>Automatically granted while you walk the Devouring pathway."
     render-type: STATIC
-    nexo-texture: "%nexo_devouring%"
+    nexo-texture: "<glyph:devouring>"
     bonus:
       type: MOB_LOOT_BOOST
       value: 0.05
@@ -735,7 +735,7 @@ titles:
       - "<gray>Built to the heavens, felled all the same."
       - "<dark_gray>Automatically granted while you walk the Tower pathway."
     render-type: STATIC
-    nexo-texture: "%nexo_tower%"
+    nexo-texture: "<glyph:tower>"
     bonus:
       type: FALL_DAMAGE_REDUCTION
       value: 0.05
@@ -751,7 +751,7 @@ titles:
       - "<gray>Outlasts every age it was born into."
       - "<dark_gray>Automatically granted while you walk the Aeon pathway."
     render-type: STATIC
-    nexo-texture: "%nexo_aeon%"
+    nexo-texture: "<glyph:aeon>"
     bonus:
       type: EXP_BOOST
       value: 0.04
@@ -767,7 +767,7 @@ titles:
       - "<gray>Entropy given purpose and direction."
       - "<dark_gray>Automatically granted while you walk the Second Law pathway."
     render-type: STATIC
-    nexo-texture: "%nexo_secondlaw%"
+    nexo-texture: "<glyph:secondlaw>"
     bonus:
       type: MAGIC_DAMAGE_BOOST
       value: 0.05
@@ -783,7 +783,7 @@ titles:
       - "<gray>Time moves on. This does not."
       - "<dark_gray>Automatically granted while you walk the Everlasting pathway."
     render-type: STATIC
-    nexo-texture: "%nexo_everlasting%"
+    nexo-texture: "<glyph:everlasting>"
     bonus:
       type: HEALING_BOOST
       value: 0.05
@@ -798,7 +798,7 @@ titles:
     description:
       - "<gray>Custom reward granted for winning a Mysterria event."
     render-type: STATIC
-    nexo-texture: "%nexo_the_ragnarok%"
+    nexo-texture: "<glyph:the_ragnarok>"
     bonus:
       type: DAMAGE_BOOST
       value: 0.01
@@ -813,7 +813,7 @@ titles:
     description:
       - "<gray>Custom reward granted for winning a Mysterria event."
     render-type: STATIC
-    nexo-texture: "%nexo_dragoness%"
+    nexo-texture: "<glyph:dragoness>"
     bonus:
       type: FALL_DAMAGE_REDUCTION
       value: 0.05
@@ -828,7 +828,7 @@ titles:
     description:
       - "<gray>Custom reward granted for winning a Mysterria event."
     render-type: STATIC
-    nexo-texture: "%nexo_welt%"
+    nexo-texture: "<glyph:welt>"
     bonus:
       type: DURABILITY_WEAR_REDUCTION
       value: 0.3333
@@ -843,7 +843,7 @@ titles:
     description:
       - "<gray>Custom reward granted for winning a Mysterria event."
     render-type: STATIC
-    nexo-texture: "%nexo_watcher_of_light_and_darkness%"
+    nexo-texture: "<glyph:watcher_of_light_and_darkness>"
     bonus:
       type: MADNESS_REDUCTION
       value: 0.01
@@ -858,7 +858,7 @@ titles:
     description:
       - "<gray>Custom reward granted for winning a Mysterria event."
     render-type: STATIC
-    nexo-texture: "%nexo_prophet_of_the_fool%"
+    nexo-texture: "<glyph:prophet_of_the_fool>"
     bonus:
       type: FISHING_LUCK_BOOST
       value: 0.03
@@ -873,7 +873,7 @@ titles:
     description:
       - "<gray>Custom reward granted for winning a Mysterria event."
     render-type: STATIC
-    nexo-texture: "%nexo_king_of_a_kingless_world%"
+    nexo-texture: "<glyph:king_of_a_kingless_world>"
     bonus:
       type: MADNESS_REDUCTION
       value: 0.01
@@ -888,7 +888,7 @@ titles:
     description:
       - "<gray>Custom reward granted for winning a Mysterria event."
     render-type: STATIC
-    nexo-texture: "%nexo_thursdays_thunder%"
+    nexo-texture: "<glyph:thursdays_thunder>"
     bonus:
       type: STORM_LIGHTNING_REDUCTION
       value: 1.0
@@ -904,7 +904,7 @@ titles:
       - "<gray>Kept watch until the dead could rest."
       - "<dark_gray>Granted by Factions for finishing every quest of the church event."
     render-type: STATIC
-    nexo-texture: "%nexo_keeper_of_the_vigil%"
+    nexo-texture: "<glyph:keeper_of_the_vigil>"
     bonus:
       type: MADNESS_REDUCTION
       value: 0.02
@@ -920,7 +920,7 @@ titles:
       - "<gray>The sea gave its blessing, this once."
       - "<dark_gray>Granted by Factions for finishing every quest of the church event."
     render-type: STATIC
-    nexo-texture: "%nexo_blessed_by_the_tide%"
+    nexo-texture: "<glyph:blessed_by_the_tide>"
     bonus:
       type: KNOCKBACK_RESISTANCE_BOOST
       value: 0.02
@@ -936,7 +936,7 @@ titles:
       - "<gray>Read what was left open for one night."
       - "<dark_gray>Granted by Factions for finishing every quest of the church event."
     render-type: STATIC
-    nexo-texture: "%nexo_reader_of_open_shelves%"
+    nexo-texture: "<glyph:reader_of_open_shelves>"
     bonus:
       type: EXP_BOOST
       value: 0.02
@@ -952,7 +952,7 @@ titles:
       - "<gray>Gave back to the earth what it gave."
       - "<dark_gray>Granted by Factions for finishing every quest of the church event."
     render-type: STATIC
-    nexo-texture: "%nexo_harvest_hand%"
+    nexo-texture: "<glyph:harvest_hand>"
     bonus:
       type: SATURATION_BOOST
       value: 0.02
