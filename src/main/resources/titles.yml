@@ -4,7 +4,7 @@ titles:
     description:
       - "<gray>Marked by the month the anniversary began."
     render-type: STATIC
-    nexo-texture: "<glyph:august_born>"
+    nexo-texture: "<sprite:gui:titles/august_born/0><sprite:gui:titles/august_born/1><sprite:gui:titles/august_born/2><sprite:gui:titles/august_born/3><sprite:gui:titles/august_born/4><sprite:gui:titles/august_born/5><sprite:gui:titles/august_born/6><sprite:gui:titles/august_born/7><sprite:gui:titles/august_born/8><sprite:gui:titles/august_born/9><sprite:gui:titles/august_born/10>"
     bonus:
       type: EXP_BOOST
       value: 0.03
@@ -19,7 +19,7 @@ titles:
     description:
       - "<gray>Given freely, remembered fondly."
     render-type: STATIC
-    nexo-texture: "<glyph:the_generous>"
+    nexo-texture: "<sprite:gui:titles/the_generous/0><sprite:gui:titles/the_generous/1><sprite:gui:titles/the_generous/2><sprite:gui:titles/the_generous/3><sprite:gui:titles/the_generous/4><sprite:gui:titles/the_generous/5><sprite:gui:titles/the_generous/6><sprite:gui:titles/the_generous/7><sprite:gui:titles/the_generous/8><sprite:gui:titles/the_generous/9><sprite:gui:titles/the_generous/10>"
     bonus:
       type: SATURATION_BOOST
       value: 0.03
@@ -35,7 +35,7 @@ titles:
       - "<gray>Stood by Mysterria through it all."
       - "<dark_gray>Automatically granted for claiming every Advent Calendar day."
     render-type: STATIC
-    nexo-texture: "<glyph:the_loyalist>"
+    nexo-texture: "<sprite:gui:titles/the_loyalist/0><sprite:gui:titles/the_loyalist/1><sprite:gui:titles/the_loyalist/2><sprite:gui:titles/the_loyalist/3><sprite:gui:titles/the_loyalist/4><sprite:gui:titles/the_loyalist/5><sprite:gui:titles/the_loyalist/6><sprite:gui:titles/the_loyalist/7><sprite:gui:titles/the_loyalist/8><sprite:gui:titles/the_loyalist/9><sprite:gui:titles/the_loyalist/10>"
     bonus:
       type: DEFENSE_BOOST
       value: 0.03
@@ -55,7 +55,7 @@ titles:
       - "<gray>Glimpsed something beyond the veil."
       - "<dark_gray>Automatically granted while you are a Beyonder."
     render-type: STATIC
-    nexo-texture: "<glyph:beyonder>"
+    nexo-texture: "<sprite:gui:titles/beyonder/0><sprite:gui:titles/beyonder/1><sprite:gui:titles/beyonder/2><sprite:gui:titles/beyonder/3><sprite:gui:titles/beyonder/4><sprite:gui:titles/beyonder/5><sprite:gui:titles/beyonder/6><sprite:gui:titles/beyonder/7><sprite:gui:titles/beyonder/8>"
     bonus:
       type: MAGIC_DAMAGE_BOOST
       value: 0.02
@@ -71,7 +71,7 @@ titles:
       - "<gray>Not quite mortal, not quite divine."
       - "<dark_gray>Automatically granted at Sequence 4 or higher."
     render-type: STATIC
-    nexo-texture: "<glyph:demigod>"
+    nexo-texture: "<sprite:gui:titles/demigod/0><sprite:gui:titles/demigod/1><sprite:gui:titles/demigod/2><sprite:gui:titles/demigod/3><sprite:gui:titles/demigod/4><sprite:gui:titles/demigod/5><sprite:gui:titles/demigod/6><sprite:gui:titles/demigod/7>"
     bonus:
       type: MAGIC_DEFENSE_BOOST
       value: 0.03
@@ -87,7 +87,7 @@ titles:
       - "<gray>Devotion made manifest."
       - "<dark_gray>Automatically granted at Sequence 3 or higher."
     render-type: STATIC
-    nexo-texture: "<glyph:saint>"
+    nexo-texture: "<sprite:gui:titles/saint/0><sprite:gui:titles/saint/1><sprite:gui:titles/saint/2><sprite:gui:titles/saint/3><sprite:gui:titles/saint/4><sprite:gui:titles/saint/5>"
     bonus:
       type: MADNESS_REDUCTION
       value: 0.03
@@ -103,7 +103,7 @@ titles:
       - "<gray>Touched by wings unseen."
       - "<dark_gray>Automatically granted at Sequence 2 or higher."
     render-type: STATIC
-    nexo-texture: "<glyph:angel>"
+    nexo-texture: "<sprite:gui:titles/angel/0><sprite:gui:titles/angel/1><sprite:gui:titles/angel/2><sprite:gui:titles/angel/3><sprite:gui:titles/angel/4><sprite:gui:titles/angel/5>"
     bonus:
       type: HEALING_BOOST
       value: 0.03
@@ -119,7 +119,7 @@ titles:
       - "<gray>First among the heavenly host."
       - "<dark_gray>Automatically granted at Sequence 1 or higher."
     render-type: STATIC
-    nexo-texture: "<glyph:archangel>"
+    nexo-texture: "<sprite:gui:titles/archangel/0><sprite:gui:titles/archangel/1><sprite:gui:titles/archangel/2><sprite:gui:titles/archangel/3><sprite:gui:titles/archangel/4><sprite:gui:titles/archangel/5><sprite:gui:titles/archangel/6><sprite:gui:titles/archangel/7><sprite:gui:titles/archangel/8>"
     bonus:
       type: MAGIC_DAMAGE_BOOST
       value: 0.04
@@ -135,7 +135,7 @@ titles:
       - "<gray>Worshipped, not merely admired."
       - "<dark_gray>Automatically granted at Sequence 0."
     render-type: STATIC
-    nexo-texture: "<glyph:deity>"
+    nexo-texture: "<sprite:gui:titles/deity/0><sprite:gui:titles/deity/1><sprite:gui:titles/deity/2><sprite:gui:titles/deity/3><sprite:gui:titles/deity/4><sprite:gui:titles/deity/5>"
     bonus:
       type: MAGIC_DEFENSE_BOOST
       value: 0.05
@@ -150,7 +150,7 @@ titles:
     description:
       - "<gray>Mysterria's staunchest supporter."
     render-type: STATIC
-    nexo-texture: "<glyph:apex_patron>"
+    nexo-texture: "<sprite:gui:titles/apex_patron/0><sprite:gui:titles/apex_patron/1><sprite:gui:titles/apex_patron/2><sprite:gui:titles/apex_patron/3><sprite:gui:titles/apex_patron/4><sprite:gui:titles/apex_patron/5><sprite:gui:titles/apex_patron/6><sprite:gui:titles/apex_patron/7><sprite:gui:titles/apex_patron/8><sprite:gui:titles/apex_patron/9><sprite:gui:titles/apex_patron/10>"
     bonus:
       type: DAMAGE_BOOST
       value: 0.04
@@ -166,7 +166,7 @@ titles:
       - "<gray>There is no other quite like you."
       - "<dark_gray>Automatically granted while your uniqueness trait is active."
     render-type: STATIC
-    nexo-texture: "<glyph:unique>"
+    nexo-texture: "<sprite:gui:titles/unique/0><sprite:gui:titles/unique/1><sprite:gui:titles/unique/2><sprite:gui:titles/unique/3><sprite:gui:titles/unique/4><sprite:gui:titles/unique/5><sprite:gui:titles/unique/6>"
     bonus:
       type: FISHING_LUCK_BOOST
       value: 0.03
@@ -181,7 +181,7 @@ titles:
     description:
       - "<gray>Every rarity, accounted for."
     render-type: STATIC
-    nexo-texture: "<glyph:collectioner>"
+    nexo-texture: "<sprite:gui:titles/collectioner/0><sprite:gui:titles/collectioner/1><sprite:gui:titles/collectioner/2><sprite:gui:titles/collectioner/3><sprite:gui:titles/collectioner/4><sprite:gui:titles/collectioner/5><sprite:gui:titles/collectioner/6><sprite:gui:titles/collectioner/7><sprite:gui:titles/collectioner/8><sprite:gui:titles/collectioner/9><sprite:gui:titles/collectioner/10><sprite:gui:titles/collectioner/11>"
     bonus:
       type: MOB_LOOT_BOOST
       value: 0.04
@@ -196,7 +196,7 @@ titles:
     description:
       - "<gray>Shines brighter than the rest."
     render-type: STATIC
-    nexo-texture: "<glyph:radiant>"
+    nexo-texture: "<sprite:gui:titles/radiant/0><sprite:gui:titles/radiant/1><sprite:gui:titles/radiant/2><sprite:gui:titles/radiant/3><sprite:gui:titles/radiant/4><sprite:gui:titles/radiant/5><sprite:gui:titles/radiant/6><sprite:gui:titles/radiant/7>"
     bonus:
       type: EXP_BOOST
       value: 0.05
@@ -211,7 +211,7 @@ titles:
     description:
       - "<gray>Watches over the flock, always."
     render-type: STATIC
-    nexo-texture: "<glyph:shepherd>"
+    nexo-texture: "<sprite:gui:titles/shepherd/0><sprite:gui:titles/shepherd/1><sprite:gui:titles/shepherd/2><sprite:gui:titles/shepherd/3><sprite:gui:titles/shepherd/4><sprite:gui:titles/shepherd/5><sprite:gui:titles/shepherd/6><sprite:gui:titles/shepherd/7><sprite:gui:titles/shepherd/8>"
     bonus:
       type: HEALING_BOOST
       value: 0.04
@@ -226,7 +226,7 @@ titles:
     description:
       - "<gray>Charts the course others follow."
     render-type: STATIC
-    nexo-texture: "<glyph:leader>"
+    nexo-texture: "<sprite:gui:titles/leader/0><sprite:gui:titles/leader/1><sprite:gui:titles/leader/2><sprite:gui:titles/leader/3><sprite:gui:titles/leader/4><sprite:gui:titles/leader/5><sprite:gui:titles/leader/6>"
     bonus:
       type: DAMAGE_BOOST
       value: 0.04
@@ -241,7 +241,7 @@ titles:
     description:
       - "<gray>Builds the world beneath your feet."
     render-type: STATIC
-    nexo-texture: "<glyph:developer>"
+    nexo-texture: "<sprite:gui:titles/developer/0><sprite:gui:titles/developer/1><sprite:gui:titles/developer/2><sprite:gui:titles/developer/3><sprite:gui:titles/developer/4><sprite:gui:titles/developer/5><sprite:gui:titles/developer/6><sprite:gui:titles/developer/7><sprite:gui:titles/developer/8>"
     bonus:
       type: DEFENSE_BOOST
       value: 0.04
@@ -256,7 +256,7 @@ titles:
     description:
       - "<gray>Answers to no one but the server itself."
     render-type: STATIC
-    nexo-texture: "<glyph:owner>"
+    nexo-texture: "<sprite:gui:titles/owner/0><sprite:gui:titles/owner/1><sprite:gui:titles/owner/2><sprite:gui:titles/owner/3><sprite:gui:titles/owner/4><sprite:gui:titles/owner/5>"
     bonus:
       type: DEFENSE_BOOST
       value: 0.05
@@ -271,7 +271,7 @@ titles:
     description:
       - "<gray>Confirmed, trusted, beyond doubt."
     render-type: STATIC
-    nexo-texture: "<glyph:verified>"
+    nexo-texture: "<sprite:gui:titles/verified/0><sprite:gui:titles/verified/1><sprite:gui:titles/verified/2><sprite:gui:titles/verified/3><sprite:gui:titles/verified/4><sprite:gui:titles/verified/5><sprite:gui:titles/verified/6><sprite:gui:titles/verified/7><sprite:gui:titles/verified/8>"
     bonus:
       type: EXP_BOOST
       value: 0.02
@@ -287,7 +287,7 @@ titles:
       - "<gray>A threshold between what is and what could be."
       - "<dark_gray>Automatically granted while you walk the Door pathway."
     render-type: STATIC
-    nexo-texture: "<glyph:door>"
+    nexo-texture: "<sprite:gui:titles/door/0><sprite:gui:titles/door/1><sprite:gui:titles/door/2><sprite:gui:titles/door/3><sprite:gui:titles/door/4><sprite:gui:titles/door/5><sprite:gui:titles/door/6><sprite:gui:titles/door/7>"
     bonus:
       type: FALL_DAMAGE_REDUCTION
       value: 0.04
@@ -303,7 +303,7 @@ titles:
       - "<gray>Burns eternal, blinding all who look too long."
       - "<dark_gray>Automatically granted while you walk the Sun pathway."
     render-type: STATIC
-    nexo-texture: "<glyph:sun>"
+    nexo-texture: "<sprite:gui:titles/sun/0><sprite:gui:titles/sun/1><sprite:gui:titles/sun/2><sprite:gui:titles/sun/3><sprite:gui:titles/sun/4><sprite:gui:titles/sun/5><sprite:gui:titles/sun/6>"
     bonus:
       type: HEALING_BOOST
       value: 0.04
@@ -319,7 +319,7 @@ titles:
       - "<gray>Rules through strength, answers to none."
       - "<dark_gray>Automatically granted while you walk the Tyrant pathway."
     render-type: STATIC
-    nexo-texture: "<glyph:tyrant>"
+    nexo-texture: "<sprite:gui:titles/tyrant/0><sprite:gui:titles/tyrant/1><sprite:gui:titles/tyrant/2><sprite:gui:titles/tyrant/3><sprite:gui:titles/tyrant/4><sprite:gui:titles/tyrant/5><sprite:gui:titles/tyrant/6><sprite:gui:titles/tyrant/7><sprite:gui:titles/tyrant/8><sprite:gui:titles/tyrant/9>"
     bonus:
       type: DAMAGE_BOOST
       value: 0.05
@@ -335,7 +335,7 @@ titles:
       - "<gray>Walks where wisdom fears to tread."
       - "<dark_gray>Automatically granted while you walk the Fool pathway."
     render-type: STATIC
-    nexo-texture: "<glyph:fool>"
+    nexo-texture: "<sprite:gui:titles/fool/0><sprite:gui:titles/fool/1><sprite:gui:titles/fool/2><sprite:gui:titles/fool/3><sprite:gui:titles/fool/4><sprite:gui:titles/fool/5><sprite:gui:titles/fool/6><sprite:gui:titles/fool/7>"
     bonus:
       type: FISHING_LUCK_BOOST
       value: 0.04
@@ -351,7 +351,7 @@ titles:
       - "<gray>Faith made flesh, devotion made power."
       - "<dark_gray>Automatically granted while you walk the Priest pathway."
     render-type: STATIC
-    nexo-texture: "<glyph:priest>"
+    nexo-texture: "<sprite:gui:titles/priest/0><sprite:gui:titles/priest/1><sprite:gui:titles/priest/2><sprite:gui:titles/priest/3><sprite:gui:titles/priest/4><sprite:gui:titles/priest/5><sprite:gui:titles/priest/6><sprite:gui:titles/priest/7><sprite:gui:titles/priest/8><sprite:gui:titles/priest/9>"
     bonus:
       type: MADNESS_REDUCTION
       value: 0.04
@@ -367,7 +367,7 @@ titles:
       - "<gray>Beauty and ruin, wound into one."
       - "<dark_gray>Automatically granted while you walk the Demoness pathway."
     render-type: STATIC
-    nexo-texture: "<glyph:demoness>"
+    nexo-texture: "<sprite:gui:titles/demoness/0><sprite:gui:titles/demoness/1><sprite:gui:titles/demoness/2><sprite:gui:titles/demoness/3><sprite:gui:titles/demoness/4><sprite:gui:titles/demoness/5><sprite:gui:titles/demoness/6><sprite:gui:titles/demoness/7><sprite:gui:titles/demoness/8><sprite:gui:titles/demoness/9><sprite:gui:titles/demoness/10>"
     bonus:
       type: MAGIC_DAMAGE_BOOST
       value: 0.04
@@ -383,7 +383,7 @@ titles:
       - "<gray>A flaw in the pattern that refuses to be fixed."
       - "<dark_gray>Automatically granted while you walk the Error pathway."
     render-type: STATIC
-    nexo-texture: "<glyph:error>"
+    nexo-texture: "<sprite:gui:titles/error/0><sprite:gui:titles/error/1><sprite:gui:titles/error/2><sprite:gui:titles/error/3><sprite:gui:titles/error/4><sprite:gui:titles/error/5><sprite:gui:titles/error/6><sprite:gui:titles/error/7><sprite:gui:titles/error/8>"
     bonus:
       type: DEFENSE_BOOST
       value: 0.03
@@ -399,7 +399,7 @@ titles:
       - "<gray>Sees what has not yet come to pass."
       - "<dark_gray>Automatically granted while you walk the Visionary pathway."
     render-type: STATIC
-    nexo-texture: "<glyph:visionary>"
+    nexo-texture: "<sprite:gui:titles/visionary/0><sprite:gui:titles/visionary/1><sprite:gui:titles/visionary/2><sprite:gui:titles/visionary/3><sprite:gui:titles/visionary/4><sprite:gui:titles/visionary/5><sprite:gui:titles/visionary/6><sprite:gui:titles/visionary/7><sprite:gui:titles/visionary/8><sprite:gui:titles/visionary/9><sprite:gui:titles/visionary/10><sprite:gui:titles/visionary/11>"
     bonus:
       type: POTION_DURATION_BOOST
       value: 0.04
@@ -415,7 +415,7 @@ titles:
       - "<gray>Fate bends where this path walks."
       - "<dark_gray>Automatically granted while you walk the Fortune pathway."
     render-type: STATIC
-    nexo-texture: "<glyph:fortune>"
+    nexo-texture: "<sprite:gui:titles/fortune/0><sprite:gui:titles/fortune/1><sprite:gui:titles/fortune/2><sprite:gui:titles/fortune/3><sprite:gui:titles/fortune/4><sprite:gui:titles/fortune/5><sprite:gui:titles/fortune/6><sprite:gui:titles/fortune/7><sprite:gui:titles/fortune/8><sprite:gui:titles/fortune/9><sprite:gui:titles/fortune/10>"
     bonus:
       type: MOB_LOOT_BOOST
       value: 0.04
@@ -431,7 +431,7 @@ titles:
       - "<gray>Suspended between sacrifice and revelation."
       - "<dark_gray>Automatically granted while you walk the Hanged pathway."
     render-type: STATIC
-    nexo-texture: "<glyph:hanged>"
+    nexo-texture: "<sprite:gui:titles/hanged/0><sprite:gui:titles/hanged/1><sprite:gui:titles/hanged/2><sprite:gui:titles/hanged/3><sprite:gui:titles/hanged/4><sprite:gui:titles/hanged/5><sprite:gui:titles/hanged/6><sprite:gui:titles/hanged/7><sprite:gui:titles/hanged/8><sprite:gui:titles/hanged/9>"
     bonus:
       type: HUNGER_DRAIN_REDUCTION
       value: 0.04
@@ -447,7 +447,7 @@ titles:
       - "<gray>Where no light dares to follow."
       - "<dark_gray>Automatically granted while you walk the Darkness pathway."
     render-type: STATIC
-    nexo-texture: "<glyph:darkness>"
+    nexo-texture: "<sprite:gui:titles/darkness/0><sprite:gui:titles/darkness/1><sprite:gui:titles/darkness/2><sprite:gui:titles/darkness/3><sprite:gui:titles/darkness/4><sprite:gui:titles/darkness/5><sprite:gui:titles/darkness/6><sprite:gui:titles/darkness/7><sprite:gui:titles/darkness/8><sprite:gui:titles/darkness/9><sprite:gui:titles/darkness/10>"
     bonus:
       type: KNOCKBACK_RESISTANCE_BOOST
       value: 0.04
@@ -463,7 +463,7 @@ titles:
       - "<gray>The standard by which others are measured."
       - "<dark_gray>Automatically granted while you walk the Paragon pathway."
     render-type: STATIC
-    nexo-texture: "<glyph:paragon>"
+    nexo-texture: "<sprite:gui:titles/paragon/0><sprite:gui:titles/paragon/1><sprite:gui:titles/paragon/2><sprite:gui:titles/paragon/3><sprite:gui:titles/paragon/4><sprite:gui:titles/paragon/5><sprite:gui:titles/paragon/6><sprite:gui:titles/paragon/7><sprite:gui:titles/paragon/8><sprite:gui:titles/paragon/9><sprite:gui:titles/paragon/10>"
     bonus:
       type: DEFENSE_BOOST
       value: 0.04
@@ -479,7 +479,7 @@ titles:
       - "<gray>Bound to the world beneath the sky."
       - "<dark_gray>Automatically granted while you walk the Sublunary pathway."
     render-type: STATIC
-    nexo-texture: "<glyph:sublunary>"
+    nexo-texture: "<sprite:gui:titles/sublunary/0><sprite:gui:titles/sublunary/1><sprite:gui:titles/sublunary/2><sprite:gui:titles/sublunary/3><sprite:gui:titles/sublunary/4><sprite:gui:titles/sublunary/5><sprite:gui:titles/sublunary/6><sprite:gui:titles/sublunary/7><sprite:gui:titles/sublunary/8><sprite:gui:titles/sublunary/9><sprite:gui:titles/sublunary/10><sprite:gui:titles/sublunary/11>"
     bonus:
       type: SATURATION_BOOST
       value: 0.03
@@ -495,7 +495,7 @@ titles:
       - "<gray>Distills the impossible into the real."
       - "<dark_gray>Automatically granted while you walk the Condenser pathway."
     render-type: STATIC
-    nexo-texture: "<glyph:condenser>"
+    nexo-texture: "<sprite:gui:titles/condenser/0><sprite:gui:titles/condenser/1><sprite:gui:titles/condenser/2><sprite:gui:titles/condenser/3><sprite:gui:titles/condenser/4><sprite:gui:titles/condenser/5><sprite:gui:titles/condenser/6><sprite:gui:titles/condenser/7><sprite:gui:titles/condenser/8><sprite:gui:titles/condenser/9><sprite:gui:titles/condenser/10><sprite:gui:titles/condenser/11>"
     bonus:
       type: MAGIC_DEFENSE_BOOST
       value: 0.03
@@ -511,7 +511,7 @@ titles:
       - "<gray>A word spoken, and reality obeys."
       - "<dark_gray>Automatically granted while you walk the Edict pathway."
     render-type: STATIC
-    nexo-texture: "<glyph:edict>"
+    nexo-texture: "<sprite:gui:titles/edict/0><sprite:gui:titles/edict/1><sprite:gui:titles/edict/2><sprite:gui:titles/edict/3><sprite:gui:titles/edict/4><sprite:gui:titles/edict/5><sprite:gui:titles/edict/6><sprite:gui:titles/edict/7><sprite:gui:titles/edict/8>"
     bonus:
       type: DAMAGE_BOOST
       value: 0.03
@@ -527,7 +527,7 @@ titles:
       - "<gray>Order was only ever a suggestion."
       - "<dark_gray>Automatically granted while you walk the Chaos pathway."
     render-type: STATIC
-    nexo-texture: "<glyph:chaos>"
+    nexo-texture: "<sprite:gui:titles/chaos/0><sprite:gui:titles/chaos/1><sprite:gui:titles/chaos/2><sprite:gui:titles/chaos/3><sprite:gui:titles/chaos/4><sprite:gui:titles/chaos/5><sprite:gui:titles/chaos/6><sprite:gui:titles/chaos/7><sprite:gui:titles/chaos/8>"
     bonus:
       type: EXP_BOOST
       value: 0.03
@@ -543,7 +543,7 @@ titles:
       - "<gray>Truth and madness, indistinguishable in the fog."
       - "<dark_gray>Automatically granted while you walk the Chaosmist pathway."
     render-type: STATIC
-    nexo-texture: "<glyph:chaosmist>"
+    nexo-texture: "<sprite:gui:titles/chaosmist/0><sprite:gui:titles/chaosmist/1><sprite:gui:titles/chaosmist/2><sprite:gui:titles/chaosmist/3><sprite:gui:titles/chaosmist/4><sprite:gui:titles/chaosmist/5><sprite:gui:titles/chaosmist/6><sprite:gui:titles/chaosmist/7><sprite:gui:titles/chaosmist/8><sprite:gui:titles/chaosmist/9><sprite:gui:titles/chaosmist/10><sprite:gui:titles/chaosmist/11>"
     bonus:
       type: MAGIC_DEFENSE_BOOST
       value: 0.03
@@ -559,7 +559,7 @@ titles:
       - "<gray>The name that binds a bloodline together."
       - "<dark_gray>Automatically granted while you walk the Patriarch pathway."
     render-type: STATIC
-    nexo-texture: "<glyph:patriarch>"
+    nexo-texture: "<sprite:gui:titles/patriarch/0><sprite:gui:titles/patriarch/1><sprite:gui:titles/patriarch/2><sprite:gui:titles/patriarch/3><sprite:gui:titles/patriarch/4><sprite:gui:titles/patriarch/5><sprite:gui:titles/patriarch/6><sprite:gui:titles/patriarch/7><sprite:gui:titles/patriarch/8><sprite:gui:titles/patriarch/9><sprite:gui:titles/patriarch/10><sprite:gui:titles/patriarch/11>"
     bonus:
       type: DEFENSE_BOOST
       value: 0.04
@@ -575,7 +575,7 @@ titles:
       - "<gray>The end that walks and speaks."
       - "<dark_gray>Automatically granted while you walk the Death pathway."
     render-type: STATIC
-    nexo-texture: "<glyph:death>"
+    nexo-texture: "<sprite:gui:titles/death/0><sprite:gui:titles/death/1><sprite:gui:titles/death/2><sprite:gui:titles/death/3><sprite:gui:titles/death/4><sprite:gui:titles/death/5><sprite:gui:titles/death/6><sprite:gui:titles/death/7><sprite:gui:titles/death/8>"
     bonus:
       type: DAMAGE_BOOST
       value: 0.05
@@ -591,7 +591,7 @@ titles:
       - "<gray>Dominion is not claimed, it is inherited."
       - "<dark_gray>Automatically granted while you walk the Emperor pathway."
     render-type: STATIC
-    nexo-texture: "<glyph:emperor>"
+    nexo-texture: "<sprite:gui:titles/emperor/0><sprite:gui:titles/emperor/1><sprite:gui:titles/emperor/2><sprite:gui:titles/emperor/3><sprite:gui:titles/emperor/4><sprite:gui:titles/emperor/5><sprite:gui:titles/emperor/6><sprite:gui:titles/emperor/7><sprite:gui:titles/emperor/8><sprite:gui:titles/emperor/9><sprite:gui:titles/emperor/10>"
     bonus:
       type: MAGIC_DEFENSE_BOOST
       value: 0.04
@@ -607,7 +607,7 @@ titles:
       - "<gray>Distant, cold, and always watching."
       - "<dark_gray>Automatically granted while you walk the Moon pathway."
     render-type: STATIC
-    nexo-texture: "<glyph:moon>"
+    nexo-texture: "<sprite:gui:titles/moon/0><sprite:gui:titles/moon/1><sprite:gui:titles/moon/2><sprite:gui:titles/moon/3><sprite:gui:titles/moon/4><sprite:gui:titles/moon/5><sprite:gui:titles/moon/6><sprite:gui:titles/moon/7>"
     bonus:
       type: POTION_DURATION_BOOST
       value: 0.03
@@ -623,7 +623,7 @@ titles:
       - "<gray>Judgement rendered without hesitation."
       - "<dark_gray>Automatically granted while you walk the Justiciar pathway."
     render-type: STATIC
-    nexo-texture: "<glyph:justiciar>"
+    nexo-texture: "<sprite:gui:titles/justiciar/0><sprite:gui:titles/justiciar/1><sprite:gui:titles/justiciar/2><sprite:gui:titles/justiciar/3><sprite:gui:titles/justiciar/4><sprite:gui:titles/justiciar/5><sprite:gui:titles/justiciar/6><sprite:gui:titles/justiciar/7><sprite:gui:titles/justiciar/8><sprite:gui:titles/justiciar/9><sprite:gui:titles/justiciar/10><sprite:gui:titles/justiciar/11>"
     bonus:
       type: DEFENSE_BOOST
       value: 0.04
@@ -639,7 +639,7 @@ titles:
       - "<gray>Stare long enough, and it stares back."
       - "<dark_gray>Automatically granted while you walk the Abyss pathway."
     render-type: STATIC
-    nexo-texture: "<glyph:abyss>"
+    nexo-texture: "<sprite:gui:titles/abyss/0><sprite:gui:titles/abyss/1><sprite:gui:titles/abyss/2><sprite:gui:titles/abyss/3><sprite:gui:titles/abyss/4><sprite:gui:titles/abyss/5><sprite:gui:titles/abyss/6><sprite:gui:titles/abyss/7><sprite:gui:titles/abyss/8>"
     bonus:
       type: MAGIC_DEFENSE_BOOST
       value: 0.05
@@ -655,7 +655,7 @@ titles:
       - "<gray>A shadow too large to step out from under."
       - "<dark_gray>Automatically granted while you walk the Giant pathway."
     render-type: STATIC
-    nexo-texture: "<glyph:giant>"
+    nexo-texture: "<sprite:gui:titles/giant/0><sprite:gui:titles/giant/1><sprite:gui:titles/giant/2><sprite:gui:titles/giant/3><sprite:gui:titles/giant/4><sprite:gui:titles/giant/5><sprite:gui:titles/giant/6><sprite:gui:titles/giant/7><sprite:gui:titles/giant/8>"
     bonus:
       type: KNOCKBACK_RESISTANCE_BOOST
       value: 0.05
@@ -671,7 +671,7 @@ titles:
       - "<gray>The origin from which all else grew."
       - "<dark_gray>Automatically granted while you walk the Mother pathway."
     render-type: STATIC
-    nexo-texture: "<glyph:mother>"
+    nexo-texture: "<sprite:gui:titles/mother/0><sprite:gui:titles/mother/1><sprite:gui:titles/mother/2><sprite:gui:titles/mother/3><sprite:gui:titles/mother/4><sprite:gui:titles/mother/5><sprite:gui:titles/mother/6><sprite:gui:titles/mother/7><sprite:gui:titles/mother/8><sprite:gui:titles/mother/9>"
     bonus:
       type: SATURATION_BOOST
       value: 0.04
@@ -687,7 +687,7 @@ titles:
       - "<gray>Wisdom found only in solitude."
       - "<dark_gray>Automatically granted while you walk the Hermit pathway."
     render-type: STATIC
-    nexo-texture: "<glyph:hermit>"
+    nexo-texture: "<sprite:gui:titles/hermit/0><sprite:gui:titles/hermit/1><sprite:gui:titles/hermit/2><sprite:gui:titles/hermit/3><sprite:gui:titles/hermit/4><sprite:gui:titles/hermit/5><sprite:gui:titles/hermit/6><sprite:gui:titles/hermit/7><sprite:gui:titles/hermit/8><sprite:gui:titles/hermit/9>"
     bonus:
       type: HUNGER_DRAIN_REDUCTION
       value: 0.05
@@ -703,7 +703,7 @@ titles:
       - "<gray>Bound, yet never broken."
       - "<dark_gray>Automatically granted while you walk the Chained pathway."
     render-type: STATIC
-    nexo-texture: "<glyph:chained>"
+    nexo-texture: "<sprite:gui:titles/chained/0><sprite:gui:titles/chained/1><sprite:gui:titles/chained/2><sprite:gui:titles/chained/3><sprite:gui:titles/chained/4><sprite:gui:titles/chained/5><sprite:gui:titles/chained/6><sprite:gui:titles/chained/7><sprite:gui:titles/chained/8><sprite:gui:titles/chained/9><sprite:gui:titles/chained/10>"
     bonus:
       type: KNOCKBACK_RESISTANCE_BOOST
       value: 0.04
@@ -719,7 +719,7 @@ titles:
       - "<gray>Hunger with no bottom, and no end."
       - "<dark_gray>Automatically granted while you walk the Devouring pathway."
     render-type: STATIC
-    nexo-texture: "<glyph:devouring>"
+    nexo-texture: "<sprite:gui:titles/devouring/0><sprite:gui:titles/devouring/1><sprite:gui:titles/devouring/2><sprite:gui:titles/devouring/3><sprite:gui:titles/devouring/4><sprite:gui:titles/devouring/5><sprite:gui:titles/devouring/6><sprite:gui:titles/devouring/7><sprite:gui:titles/devouring/8><sprite:gui:titles/devouring/9><sprite:gui:titles/devouring/10><sprite:gui:titles/devouring/11>"
     bonus:
       type: MOB_LOOT_BOOST
       value: 0.05
@@ -735,7 +735,7 @@ titles:
       - "<gray>Built to the heavens, felled all the same."
       - "<dark_gray>Automatically granted while you walk the Tower pathway."
     render-type: STATIC
-    nexo-texture: "<glyph:tower>"
+    nexo-texture: "<sprite:gui:titles/tower/0><sprite:gui:titles/tower/1><sprite:gui:titles/tower/2><sprite:gui:titles/tower/3><sprite:gui:titles/tower/4><sprite:gui:titles/tower/5><sprite:gui:titles/tower/6><sprite:gui:titles/tower/7><sprite:gui:titles/tower/8>"
     bonus:
       type: FALL_DAMAGE_REDUCTION
       value: 0.05
@@ -751,7 +751,7 @@ titles:
       - "<gray>Outlasts every age it was born into."
       - "<dark_gray>Automatically granted while you walk the Aeon pathway."
     render-type: STATIC
-    nexo-texture: "<glyph:aeon>"
+    nexo-texture: "<sprite:gui:titles/aeon/0><sprite:gui:titles/aeon/1><sprite:gui:titles/aeon/2><sprite:gui:titles/aeon/3><sprite:gui:titles/aeon/4><sprite:gui:titles/aeon/5><sprite:gui:titles/aeon/6><sprite:gui:titles/aeon/7>"
     bonus:
       type: EXP_BOOST
       value: 0.04
@@ -767,7 +767,7 @@ titles:
       - "<gray>Entropy given purpose and direction."
       - "<dark_gray>Automatically granted while you walk the Second Law pathway."
     render-type: STATIC
-    nexo-texture: "<glyph:secondlaw>"
+    nexo-texture: "<sprite:gui:titles/secondlaw/0><sprite:gui:titles/secondlaw/1><sprite:gui:titles/secondlaw/2><sprite:gui:titles/secondlaw/3><sprite:gui:titles/secondlaw/4><sprite:gui:titles/secondlaw/5><sprite:gui:titles/secondlaw/6><sprite:gui:titles/secondlaw/7><sprite:gui:titles/secondlaw/8><sprite:gui:titles/secondlaw/9><sprite:gui:titles/secondlaw/10><sprite:gui:titles/secondlaw/11>"
     bonus:
       type: MAGIC_DAMAGE_BOOST
       value: 0.05
@@ -783,7 +783,7 @@ titles:
       - "<gray>Time moves on. This does not."
       - "<dark_gray>Automatically granted while you walk the Everlasting pathway."
     render-type: STATIC
-    nexo-texture: "<glyph:everlasting>"
+    nexo-texture: "<sprite:gui:titles/everlasting/0><sprite:gui:titles/everlasting/1><sprite:gui:titles/everlasting/2><sprite:gui:titles/everlasting/3><sprite:gui:titles/everlasting/4><sprite:gui:titles/everlasting/5><sprite:gui:titles/everlasting/6><sprite:gui:titles/everlasting/7><sprite:gui:titles/everlasting/8><sprite:gui:titles/everlasting/9><sprite:gui:titles/everlasting/10><sprite:gui:titles/everlasting/11><sprite:gui:titles/everlasting/12><sprite:gui:titles/everlasting/13>"
     bonus:
       type: HEALING_BOOST
       value: 0.05
@@ -798,7 +798,7 @@ titles:
     description:
       - "<gray>Custom reward granted for winning a Mysterria event."
     render-type: STATIC
-    nexo-texture: "<glyph:the_ragnarok>"
+    nexo-texture: "<sprite:gui:titles/the_ragnarok/0><sprite:gui:titles/the_ragnarok/1><sprite:gui:titles/the_ragnarok/2><sprite:gui:titles/the_ragnarok/3><sprite:gui:titles/the_ragnarok/4><sprite:gui:titles/the_ragnarok/5><sprite:gui:titles/the_ragnarok/6><sprite:gui:titles/the_ragnarok/7><sprite:gui:titles/the_ragnarok/8><sprite:gui:titles/the_ragnarok/9><sprite:gui:titles/the_ragnarok/10><sprite:gui:titles/the_ragnarok/11>"
     bonus:
       type: DAMAGE_BOOST
       value: 0.01
@@ -813,7 +813,7 @@ titles:
     description:
       - "<gray>Custom reward granted for winning a Mysterria event."
     render-type: STATIC
-    nexo-texture: "<glyph:dragoness>"
+    nexo-texture: "<sprite:gui:titles/dragoness/0><sprite:gui:titles/dragoness/1><sprite:gui:titles/dragoness/2><sprite:gui:titles/dragoness/3><sprite:gui:titles/dragoness/4><sprite:gui:titles/dragoness/5><sprite:gui:titles/dragoness/6><sprite:gui:titles/dragoness/7><sprite:gui:titles/dragoness/8>"
     bonus:
       type: FALL_DAMAGE_REDUCTION
       value: 0.05
@@ -828,7 +828,7 @@ titles:
     description:
       - "<gray>Custom reward granted for winning a Mysterria event."
     render-type: STATIC
-    nexo-texture: "<glyph:welt>"
+    nexo-texture: "<sprite:gui:titles/welt/0><sprite:gui:titles/welt/1><sprite:gui:titles/welt/2><sprite:gui:titles/welt/3><sprite:gui:titles/welt/4><sprite:gui:titles/welt/5>"
     bonus:
       type: DURABILITY_WEAR_REDUCTION
       value: 0.3333
@@ -843,7 +843,7 @@ titles:
     description:
       - "<gray>Custom reward granted for winning a Mysterria event."
     render-type: STATIC
-    nexo-texture: "<glyph:watcher_of_light_and_darkness>"
+    nexo-texture: "<sprite:gui:titles/watcher_of_light_and_darkness/0><sprite:gui:titles/watcher_of_light_and_darkness/1><sprite:gui:titles/watcher_of_light_and_darkness/2><sprite:gui:titles/watcher_of_light_and_darkness/3><sprite:gui:titles/watcher_of_light_and_darkness/4><sprite:gui:titles/watcher_of_light_and_darkness/5><sprite:gui:titles/watcher_of_light_and_darkness/6><sprite:gui:titles/watcher_of_light_and_darkness/7><sprite:gui:titles/watcher_of_light_and_darkness/8><sprite:gui:titles/watcher_of_light_and_darkness/9><sprite:gui:titles/watcher_of_light_and_darkness/10><sprite:gui:titles/watcher_of_light_and_darkness/11><sprite:gui:titles/watcher_of_light_and_darkness/12><sprite:gui:titles/watcher_of_light_and_darkness/13><sprite:gui:titles/watcher_of_light_and_darkness/14><sprite:gui:titles/watcher_of_light_and_darkness/15><sprite:gui:titles/watcher_of_light_and_darkness/16><sprite:gui:titles/watcher_of_light_and_darkness/17><sprite:gui:titles/watcher_of_light_and_darkness/18><sprite:gui:titles/watcher_of_light_and_darkness/19><sprite:gui:titles/watcher_of_light_and_darkness/20><sprite:gui:titles/watcher_of_light_and_darkness/21><sprite:gui:titles/watcher_of_light_and_darkness/22>"
     bonus:
       type: MADNESS_REDUCTION
       value: 0.01
@@ -858,7 +858,7 @@ titles:
     description:
       - "<gray>Custom reward granted for winning a Mysterria event."
     render-type: STATIC
-    nexo-texture: "<glyph:prophet_of_the_fool>"
+    nexo-texture: "<sprite:gui:titles/prophet_of_the_fool/0><sprite:gui:titles/prophet_of_the_fool/1><sprite:gui:titles/prophet_of_the_fool/2><sprite:gui:titles/prophet_of_the_fool/3><sprite:gui:titles/prophet_of_the_fool/4><sprite:gui:titles/prophet_of_the_fool/5><sprite:gui:titles/prophet_of_the_fool/6><sprite:gui:titles/prophet_of_the_fool/7><sprite:gui:titles/prophet_of_the_fool/8><sprite:gui:titles/prophet_of_the_fool/9><sprite:gui:titles/prophet_of_the_fool/10><sprite:gui:titles/prophet_of_the_fool/11><sprite:gui:titles/prophet_of_the_fool/12><sprite:gui:titles/prophet_of_the_fool/13><sprite:gui:titles/prophet_of_the_fool/14><sprite:gui:titles/prophet_of_the_fool/15>"
     bonus:
       type: FISHING_LUCK_BOOST
       value: 0.03
@@ -873,7 +873,7 @@ titles:
     description:
       - "<gray>Custom reward granted for winning a Mysterria event."
     render-type: STATIC
-    nexo-texture: "<glyph:king_of_a_kingless_world>"
+    nexo-texture: "<sprite:gui:titles/king_of_a_kingless_world/0><sprite:gui:titles/king_of_a_kingless_world/1><sprite:gui:titles/king_of_a_kingless_world/2><sprite:gui:titles/king_of_a_kingless_world/3><sprite:gui:titles/king_of_a_kingless_world/4><sprite:gui:titles/king_of_a_kingless_world/5><sprite:gui:titles/king_of_a_kingless_world/6><sprite:gui:titles/king_of_a_kingless_world/7><sprite:gui:titles/king_of_a_kingless_world/8><sprite:gui:titles/king_of_a_kingless_world/9><sprite:gui:titles/king_of_a_kingless_world/10><sprite:gui:titles/king_of_a_kingless_world/11><sprite:gui:titles/king_of_a_kingless_world/12><sprite:gui:titles/king_of_a_kingless_world/13><sprite:gui:titles/king_of_a_kingless_world/14><sprite:gui:titles/king_of_a_kingless_world/15><sprite:gui:titles/king_of_a_kingless_world/16><sprite:gui:titles/king_of_a_kingless_world/17><sprite:gui:titles/king_of_a_kingless_world/18>"
     bonus:
       type: MADNESS_REDUCTION
       value: 0.01
@@ -888,7 +888,7 @@ titles:
     description:
       - "<gray>Custom reward granted for winning a Mysterria event."
     render-type: STATIC
-    nexo-texture: "<glyph:thursdays_thunder>"
+    nexo-texture: "<sprite:gui:titles/thursdays_thunder/0><sprite:gui:titles/thursdays_thunder/1><sprite:gui:titles/thursdays_thunder/2><sprite:gui:titles/thursdays_thunder/3><sprite:gui:titles/thursdays_thunder/4><sprite:gui:titles/thursdays_thunder/5><sprite:gui:titles/thursdays_thunder/6><sprite:gui:titles/thursdays_thunder/7><sprite:gui:titles/thursdays_thunder/8><sprite:gui:titles/thursdays_thunder/9><sprite:gui:titles/thursdays_thunder/10><sprite:gui:titles/thursdays_thunder/11><sprite:gui:titles/thursdays_thunder/12><sprite:gui:titles/thursdays_thunder/13>"
     bonus:
       type: STORM_LIGHTNING_REDUCTION
       value: 1.0

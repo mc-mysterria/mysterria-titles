@@ -46,3 +46,7 @@ blessed_by_the_tide:    { texture: minecraft:titles/blessed_by_the_tide.png,    
 reader_of_open_shelves: { texture: minecraft:titles/reader_of_open_shelves.png, ascent: 11, height: 13, offset: -144 }
 harvest_hand:           { texture: minecraft:titles/harvest_hand.png,           ascent: 11, height: 13, offset: -90 }
 ```
+
+## Animated title art
+
+GIF titles are rows of 8x8 vanilla sprites (`<sprite:gui:titles/<id>/<n>>`), because the client draws any sprite in text as an 8x8 square and MythicHUD owns the text shader Nexo's GIFs need. The GIFs live in mysterria-resources `tools/titles/`; after adding one, run `build.py` there with every `titles.yml` as an argument.
