@@ -50,9 +50,6 @@ public class PlayerDataManager {
         cache.values().forEach(data -> {
             if (data.isDirty()) data.clearDirty();
         });
-        if (dirty.isEmpty()) {
-            return CompletableFuture.completedFuture(null);
-        }
         return store.writeAll(dirty);
     }
 

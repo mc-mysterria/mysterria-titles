@@ -41,8 +41,8 @@ public final class BukkitTitlesService implements TitlesService {
 
 
     private PlayerTitleData loaded(UUID player) {
+        if (Bukkit.getPlayer(player) == null) return null;
         PlayerTitleData data = plugin.getPlayerDataManager().getCached(player);
-        if (data != null || Bukkit.getPlayer(player) == null) return data;
-        return plugin.getPlayerDataManager().load(player).join();
+        return data != null ? data : plugin.getPlayerDataManager().load(player).join();
     }
 }

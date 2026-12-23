@@ -2,6 +2,7 @@ package net.mysterria.titles.domain.storage.service;
 
 import com.google.gson.Gson;
 import com.google.gson.GsonBuilder;
+import com.google.gson.JsonIOException;
 import com.google.gson.JsonSyntaxException;
 import net.mysterria.titles.domain.storage.model.StoredPlayerData;
 import net.mysterria.titles.domain.title.model.PlayerTitleData;
@@ -16,6 +17,7 @@ import java.nio.file.StandardCopyOption;
 import java.util.Collection;
 import java.util.HashMap;
 import java.util.HashSet;
+import java.util.List;
 import java.util.Map;
 import java.util.Set;
 import java.util.UUID;
@@ -37,6 +39,9 @@ public class JsonPlayerDataStore {
         return thread;
     });
 
+    // Snapshots that did not reach the disk, tried again with the next autosave. IO thread only.
+    private final Map<UUID, PlayerTitleData> failed = new HashMap<>();
+
     public JsonPlayerDataStore(Path dataFolder, Logger logger) {
         this.dataFolder = dataFolder;
         this.logger = logger;
@@ -52,6 +57,10 @@ public class JsonPlayerDataStore {
     }
 
     private PlayerTitleData readSync(UUID uuid) {
+        PlayerTitleData unsaved = failed.get(uuid);
+        if (unsaved != null) {
+            return unsaved.snapshot();
+        }
         Path file = pathFor(uuid);
         if (!Files.exists(file)) {
             return new PlayerTitleData(uuid);
@@ -96,13 +105,18 @@ public class JsonPlayerDataStore {
         try (Writer writer = Files.newBufferedWriter(tmp, StandardCharsets.UTF_8)) {
             gson.toJson(stored, writer);
             Files.move(tmp, file, StandardCopyOption.REPLACE_EXISTING);
-        } catch (IOException e) {
-            logger.warning("Failed to write player data for " + data.getUuid() + ": " + e.getMessage());
+            failed.remove(data.getUuid());
+        } catch (IOException | JsonIOException e) {
+            failed.put(data.getUuid(), data);
+            logger.warning("Failed to write player data for " + data.getUuid() + ", trying again with the next autosave: " + e.getMessage());
         }
     }
 
     public CompletableFuture<Void> writeAll(Collection<PlayerTitleData> data) {
         return CompletableFuture.runAsync(() -> {
+            for (PlayerTitleData unsaved : List.copyOf(failed.values())) {
+                writeSync(unsaved);
+            }
             for (PlayerTitleData d : data) {
                 writeSync(d);
             }
