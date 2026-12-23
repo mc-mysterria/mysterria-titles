@@ -8,6 +8,8 @@ import org.bukkit.event.HandlerList;
 import org.bukkit.event.Listener;
 import org.bukkit.event.player.PlayerExpChangeEvent;
 
+import java.util.concurrent.ThreadLocalRandom;
+
 public class ExpBoostBuff extends TitleBuff implements Listener {
 
     public static final String ID = "EXP_BOOST";
@@ -35,7 +37,8 @@ public class ExpBoostBuff extends TitleBuff implements Listener {
     public void onExpChange(PlayerExpChangeEvent event) {
         double multiplier = multiplierFor(event.getPlayer().getUniqueId());
         if (multiplier != 1.0) {
-            event.setAmount((int) Math.round(event.getAmount() * multiplier));
+            // Most orbs hold 1 to 7 points: plain rounding would drop a small bonus on every one of them
+            event.setAmount((int) (event.getAmount() * multiplier + ThreadLocalRandom.current().nextDouble()));
         }
     }
 }
