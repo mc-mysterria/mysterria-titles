@@ -102,9 +102,12 @@ public class JsonPlayerDataStore {
                 System.currentTimeMillis()
         );
         Path tmp = file.resolveSibling(file.getFileName() + ".tmp");
-        try (Writer writer = Files.newBufferedWriter(tmp, StandardCharsets.UTF_8)) {
-            gson.toJson(stored, writer);
-            Files.move(tmp, file, StandardCopyOption.REPLACE_EXISTING);
+        try {
+            // Closed before the move: until then a full disk or a crash leaves the old file as it was.
+            try (Writer writer = Files.newBufferedWriter(tmp, StandardCharsets.UTF_8)) {
+                gson.toJson(stored, writer);
+            }
+            Files.move(tmp, file, StandardCopyOption.REPLACE_EXISTING, StandardCopyOption.ATOMIC_MOVE);
             failed.remove(data.getUuid());
         } catch (IOException | JsonIOException e) {
             failed.put(data.getUuid(), data);
