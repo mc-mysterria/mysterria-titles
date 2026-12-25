@@ -2,12 +2,12 @@ package net.mysterria.titles.domain.shard.listener;
 
 import lombok.RequiredArgsConstructor;
 import net.kyori.adventure.text.Component;
-import net.kyori.adventure.text.format.NamedTextColor;
 import net.mysterria.titles.MysterriaTitles;
 import net.mysterria.titles.api.event.TitleGrantedEvent;
 import net.mysterria.titles.domain.shard.service.CollectionerShardService;
 import net.mysterria.titles.domain.title.model.PlayerTitleData;
 import net.mysterria.titles.integration.UnlimitedNameTagsHook;
+import net.mysterria.titles.util.ChatLine;
 import org.bukkit.Sound;
 import org.bukkit.entity.Player;
 import org.bukkit.event.EventHandler;
@@ -38,7 +38,8 @@ public class CollectionerShardListener implements Listener {
 
         String titleId = shardService.titleId();
         if (data.hasUnlocked(titleId)) {
-            player.sendMessage(Component.text("You already hold the Collectioner title.", NamedTextColor.YELLOW));
+            ChatLine.INFO.send(player, Component.text("You already hold the Collectioner title. Put it on in ")
+                    .append(ChatLine.command("/titles"), Component.text(".")));
             return;
         }
 
@@ -46,8 +47,9 @@ public class CollectionerShardListener implements Listener {
         int have = shardService.count(player);
 
         if (have < required) {
-            player.sendMessage(Component.text("Collectioner Shards: ", NamedTextColor.GRAY)
-                    .append(Component.text(have + "/" + required, NamedTextColor.AQUA)));
+            ChatLine.INFO.send(player, Component.text("You carry ")
+                    .append(Component.text(have + " of " + required, ChatLine.VALUE),
+                            Component.text(" Collectioner Shards. Collect them all to unlock the Collectioner title.")));
             return;
         }
 
@@ -56,8 +58,8 @@ public class CollectionerShardListener implements Listener {
         UnlimitedNameTagsHook.refresh(player.getUniqueId());
         TitleGrantedEvent.fire(player.getUniqueId(), titleId, "shard");
 
-        player.sendMessage(Component.text("✓ ", NamedTextColor.GREEN)
-                .append(Component.text("You assembled the full set and unlocked the Collectioner title!", NamedTextColor.GREEN)));
+        ChatLine.REWARD.send(player, Component.text("You assembled the full set and unlocked the Collectioner title! Put it on in ", ChatLine.SUCCESS)
+                .append(ChatLine.command("/titles"), Component.text(".")));
         player.playSound(player.getLocation(), Sound.ENTITY_PLAYER_LEVELUP, 1.0f, 1.2f);
     }
 }

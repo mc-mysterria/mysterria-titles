@@ -5,8 +5,7 @@ import dev.rollczi.litecommands.invalidusage.InvalidUsage;
 import dev.rollczi.litecommands.invocation.Invocation;
 import dev.rollczi.litecommands.schematic.Schematic;
 import net.kyori.adventure.text.Component;
-import net.kyori.adventure.text.format.NamedTextColor;
-import net.kyori.adventure.text.format.TextDecoration;
+import net.mysterria.titles.util.ChatLine;
 import org.bukkit.command.CommandSender;
 
 public class InvalidUsageHandler implements dev.rollczi.litecommands.invalidusage.InvalidUsageHandler<CommandSender> {
@@ -21,23 +20,14 @@ public class InvalidUsageHandler implements dev.rollczi.litecommands.invalidusag
         Schematic schematic = result.getSchematic();
 
         if (schematic.isOnlyFirst()) {
-            sender.sendMessage(
-                    Component.text("Invalid usage of command! ", NamedTextColor.RED)
-                            .append(Component.text("(" + schematic.first() + ")", NamedTextColor.GRAY))
-            );
+            ChatLine.WARNING.send(sender, Component.text("Usage: ").append(ChatLine.command(schematic.first())));
             return;
         }
 
-        sender.sendMessage(
-                Component.text("Invalid usage of command:", NamedTextColor.RED)
-                        .decorate(TextDecoration.BOLD)
-        );
+        ChatLine.WARNING.send(sender, "No such command. You can use:");
 
         for (String scheme : schematic.all()) {
-            sender.sendMessage(
-                    Component.text("  • ", NamedTextColor.DARK_GRAY)
-                            .append(Component.text(scheme, NamedTextColor.GRAY))
-            );
+            ChatLine.INFO.send(sender, ChatLine.command(scheme));
         }
     }
 }

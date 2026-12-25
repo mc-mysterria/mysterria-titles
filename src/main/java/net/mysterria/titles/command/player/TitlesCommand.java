@@ -5,11 +5,10 @@ import dev.rollczi.litecommands.annotations.context.Context;
 import dev.rollczi.litecommands.annotations.execute.Execute;
 import dev.rollczi.litecommands.annotations.permission.Permission;
 import lombok.RequiredArgsConstructor;
-import net.kyori.adventure.text.Component;
-import net.kyori.adventure.text.format.NamedTextColor;
 import net.mysterria.titles.MysterriaTitles;
 import net.mysterria.titles.domain.title.model.PlayerTitleData;
 import net.mysterria.titles.gui.TitlesGui;
+import net.mysterria.titles.util.ChatLine;
 import org.bukkit.command.CommandSender;
 import org.bukkit.entity.Player;
 
@@ -24,7 +23,7 @@ public class TitlesCommand {
     public void open(@Context Player player) {
         PlayerTitleData data = plugin.getPlayerDataManager().getCached(player.getUniqueId());
         if (data == null) {
-            player.sendMessage(Component.text("Your titles are still loading, try again in a moment.", NamedTextColor.RED));
+            ChatLine.WARNING.send(player, "Your titles are still loading, try again in a moment.");
             return;
         }
         new TitlesGui(plugin, player, data).open();
@@ -34,6 +33,6 @@ public class TitlesCommand {
     @Permission("mysterria.titles.admin")
     public void reload(@Context CommandSender sender) {
         plugin.reload();
-        sender.sendMessage(Component.text("MysterriaTitles configuration reloaded.", NamedTextColor.GREEN));
+        ChatLine.INFO.send(sender, "MysterriaTitles configuration reloaded.");
     }
 }

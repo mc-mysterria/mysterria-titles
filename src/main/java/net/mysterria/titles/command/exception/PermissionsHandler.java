@@ -4,9 +4,7 @@ import dev.rollczi.litecommands.handler.result.ResultHandlerChain;
 import dev.rollczi.litecommands.invocation.Invocation;
 import dev.rollczi.litecommands.permission.MissingPermissions;
 import dev.rollczi.litecommands.permission.MissingPermissionsHandler;
-import net.kyori.adventure.text.Component;
-import net.kyori.adventure.text.format.NamedTextColor;
-import net.kyori.adventure.text.format.TextDecoration;
+import net.mysterria.titles.util.ChatLine;
 import org.bukkit.command.CommandSender;
 
 public class PermissionsHandler implements MissingPermissionsHandler<CommandSender> {
@@ -17,12 +15,6 @@ public class PermissionsHandler implements MissingPermissionsHandler<CommandSend
             MissingPermissions missingPermissions,
             ResultHandlerChain<CommandSender> chain
     ) {
-        String permissions = missingPermissions.asJoinedText();
-        CommandSender sender = invocation.sender();
-
-        sender.sendMessage(
-                Component.text("Missing permission! You must be granted: " + permissions, NamedTextColor.RED)
-                        .decorate(TextDecoration.BOLD)
-        );
+        ChatLine.WARNING.send(invocation.sender(), "You cannot use this command. Missing permission: " + missingPermissions.asJoinedText());
     }
 }
