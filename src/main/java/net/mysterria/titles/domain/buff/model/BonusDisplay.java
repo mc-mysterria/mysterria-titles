@@ -19,6 +19,7 @@ public class BonusDisplay {
             Map.entry("HUNGER_DRAIN_REDUCTION", new BonusDisplay("Slower Hunger Drain", BonusKind.REDUCTION)),
             Map.entry("MOB_LOOT_BOOST", new BonusDisplay("More Mob Drops", BonusKind.BOOST)),
             Map.entry("FISHING_LUCK_BOOST", new BonusDisplay("Better Fishing Catches", BonusKind.BOOST)),
+            Map.entry("LUCK_BOOST", new BonusDisplay("Chance of Double Mob Drops and Catches", BonusKind.BOOST)),
             Map.entry("KNOCKBACK_RESISTANCE_BOOST", new BonusDisplay("Less Knockback Taken", BonusKind.REDUCTION)),
             Map.entry("HEALING_BOOST", new BonusDisplay("More Healing Received", BonusKind.BOOST)),
             Map.entry("MAGIC_DAMAGE_BOOST", new BonusDisplay("More Magic Damage", BonusKind.BOOST)),

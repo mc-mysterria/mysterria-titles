@@ -898,13 +898,58 @@ titles:
       method: COMMAND
       permission: "mysterria.titles.title.thursdays_thunder"
 
+  beloved_fantasia:
+    display: "<gradient:#A854F4:#F2C454>[Beloved Fantasia]</gradient>"
+    description:
+      - "<gray>Custom reward granted for winning a Mysterria event."
+    render-type: STATIC
+    nexo-texture: "<sprite:gui:titles/beloved_fantasia/0><sprite:gui:titles/beloved_fantasia/1><sprite:gui:titles/beloved_fantasia/2><sprite:gui:titles/beloved_fantasia/3><sprite:gui:titles/beloved_fantasia/4><sprite:gui:titles/beloved_fantasia/5><sprite:gui:titles/beloved_fantasia/6><sprite:gui:titles/beloved_fantasia/7><sprite:gui:titles/beloved_fantasia/8><sprite:gui:titles/beloved_fantasia/9><sprite:gui:titles/beloved_fantasia/10><sprite:gui:titles/beloved_fantasia/11><sprite:gui:titles/beloved_fantasia/12><sprite:gui:titles/beloved_fantasia/13>"
+    bonus:
+      type: HUNGER_DRAIN_REDUCTION
+      value: 0.04
+    gui:
+      material: AMETHYST_SHARD
+    unlock:
+      method: COMMAND
+      permission: "mysterria.titles.title.beloved_fantasia"
+
+  the_serpent_of_destiny:
+    display: "<#F2C744>The Serpent Of Destiny</#F2C744>"
+    description:
+      - "<gray>Custom reward granted for winning a Mysterria event."
+    render-type: STATIC
+    nexo-texture: "<sprite:gui:titles/the_serpent_of_destiny/0><sprite:gui:titles/the_serpent_of_destiny/1><sprite:gui:titles/the_serpent_of_destiny/2><sprite:gui:titles/the_serpent_of_destiny/3><sprite:gui:titles/the_serpent_of_destiny/4><sprite:gui:titles/the_serpent_of_destiny/5><sprite:gui:titles/the_serpent_of_destiny/6><sprite:gui:titles/the_serpent_of_destiny/7><sprite:gui:titles/the_serpent_of_destiny/8><sprite:gui:titles/the_serpent_of_destiny/9><sprite:gui:titles/the_serpent_of_destiny/10><sprite:gui:titles/the_serpent_of_destiny/11><sprite:gui:titles/the_serpent_of_destiny/12><sprite:gui:titles/the_serpent_of_destiny/13><sprite:gui:titles/the_serpent_of_destiny/14><sprite:gui:titles/the_serpent_of_destiny/15><sprite:gui:titles/the_serpent_of_destiny/16><sprite:gui:titles/the_serpent_of_destiny/17>"
+    bonus:
+      type: LUCK_BOOST
+      value: 0.03
+    gui:
+      material: GOLD_NUGGET
+    unlock:
+      method: COMMAND
+      permission: "mysterria.titles.title.the_serpent_of_destiny"
+
+  crown_of_filth:
+    display: "<#FF2020>Crown of Filth</#FF2020>"
+    description:
+      - "<gray>Custom reward granted for winning a Mysterria event."
+    render-type: STATIC
+    nexo-texture: "<sprite:gui:titles/crown_of_filth/0><sprite:gui:titles/crown_of_filth/1><sprite:gui:titles/crown_of_filth/2><sprite:gui:titles/crown_of_filth/3><sprite:gui:titles/crown_of_filth/4><sprite:gui:titles/crown_of_filth/5><sprite:gui:titles/crown_of_filth/6><sprite:gui:titles/crown_of_filth/7><sprite:gui:titles/crown_of_filth/8><sprite:gui:titles/crown_of_filth/9><sprite:gui:titles/crown_of_filth/10><sprite:gui:titles/crown_of_filth/11><sprite:gui:titles/crown_of_filth/12>"
+    bonus:
+      type: MOB_LOOT_BOOST
+      value: 0.03
+    gui:
+      material: ROTTEN_FLESH
+    unlock:
+      method: COMMAND
+      permission: "mysterria.titles.title.crown_of_filth"
+
   keeper_of_the_vigil:
     display: "<#7A5CC8>Keeper of the Vigil</#7A5CC8>"
     description:
       - "<gray>Kept watch until the dead could rest."
       - "<dark_gray>Granted by Factions for finishing every quest of the church event."
     render-type: STATIC
-    nexo-texture: "<glyph:keeper_of_the_vigil>"
+    nexo-texture: "<sprite:gui:titles/keeper_of_the_vigil/0><sprite:gui:titles/keeper_of_the_vigil/1><sprite:gui:titles/keeper_of_the_vigil/2><sprite:gui:titles/keeper_of_the_vigil/3><sprite:gui:titles/keeper_of_the_vigil/4><sprite:gui:titles/keeper_of_the_vigil/5><sprite:gui:titles/keeper_of_the_vigil/6><sprite:gui:titles/keeper_of_the_vigil/7><sprite:gui:titles/keeper_of_the_vigil/8><sprite:gui:titles/keeper_of_the_vigil/9><sprite:gui:titles/keeper_of_the_vigil/10><sprite:gui:titles/keeper_of_the_vigil/11><sprite:gui:titles/keeper_of_the_vigil/12><sprite:gui:titles/keeper_of_the_vigil/13>"
     bonus:
       type: MADNESS_REDUCTION
       value: 0.02
@@ -920,7 +965,7 @@ titles:
       - "<gray>The sea gave its blessing, this once."
       - "<dark_gray>Granted by Factions for finishing every quest of the church event."
     render-type: STATIC
-    nexo-texture: "<glyph:blessed_by_the_tide>"
+    nexo-texture: "<sprite:gui:titles/blessed_by_the_tide/0><sprite:gui:titles/blessed_by_the_tide/1><sprite:gui:titles/blessed_by_the_tide/2><sprite:gui:titles/blessed_by_the_tide/3><sprite:gui:titles/blessed_by_the_tide/4><sprite:gui:titles/blessed_by_the_tide/5><sprite:gui:titles/blessed_by_the_tide/6><sprite:gui:titles/blessed_by_the_tide/7><sprite:gui:titles/blessed_by_the_tide/8><sprite:gui:titles/blessed_by_the_tide/9><sprite:gui:titles/blessed_by_the_tide/10><sprite:gui:titles/blessed_by_the_tide/11><sprite:gui:titles/blessed_by_the_tide/12><sprite:gui:titles/blessed_by_the_tide/13>"
     bonus:
       type: KNOCKBACK_RESISTANCE_BOOST
       value: 0.02
@@ -936,7 +981,7 @@ titles:
       - "<gray>Read what was left open for one night."
       - "<dark_gray>Granted by Factions for finishing every quest of the church event."
     render-type: STATIC
-    nexo-texture: "<glyph:reader_of_open_shelves>"
+    nexo-texture: "<sprite:gui:titles/reader_of_open_shelves/0><sprite:gui:titles/reader_of_open_shelves/1><sprite:gui:titles/reader_of_open_shelves/2><sprite:gui:titles/reader_of_open_shelves/3><sprite:gui:titles/reader_of_open_shelves/4><sprite:gui:titles/reader_of_open_shelves/5><sprite:gui:titles/reader_of_open_shelves/6><sprite:gui:titles/reader_of_open_shelves/7><sprite:gui:titles/reader_of_open_shelves/8><sprite:gui:titles/reader_of_open_shelves/9><sprite:gui:titles/reader_of_open_shelves/10><sprite:gui:titles/reader_of_open_shelves/11><sprite:gui:titles/reader_of_open_shelves/12><sprite:gui:titles/reader_of_open_shelves/13><sprite:gui:titles/reader_of_open_shelves/14><sprite:gui:titles/reader_of_open_shelves/15><sprite:gui:titles/reader_of_open_shelves/16>"
     bonus:
       type: EXP_BOOST
       value: 0.02
@@ -952,7 +997,7 @@ titles:
       - "<gray>Gave back to the earth what it gave."
       - "<dark_gray>Granted by Factions for finishing every quest of the church event."
     render-type: STATIC
-    nexo-texture: "<glyph:harvest_hand>"
+    nexo-texture: "<sprite:gui:titles/harvest_hand/0><sprite:gui:titles/harvest_hand/1><sprite:gui:titles/harvest_hand/2><sprite:gui:titles/harvest_hand/3><sprite:gui:titles/harvest_hand/4><sprite:gui:titles/harvest_hand/5><sprite:gui:titles/harvest_hand/6><sprite:gui:titles/harvest_hand/7><sprite:gui:titles/harvest_hand/8><sprite:gui:titles/harvest_hand/9>"
     bonus:
       type: SATURATION_BOOST
       value: 0.02

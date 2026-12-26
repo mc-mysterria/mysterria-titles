@@ -84,6 +84,7 @@ public class MysterriaTitles extends JavaPlugin {
         buffManager.register(new HungerDrainReductionBuff(this));
         buffManager.register(new MobLootBoostBuff(this));
         buffManager.register(new FishingLuckBoostBuff(this));
+        buffManager.register(new LuckBoostBuff(this));
         buffManager.register(new KnockbackResistanceBoostBuff(this));
         buffManager.register(new HealingBoostBuff(this));
         buffManager.register(new WaterBreathingBoostBuff(this));

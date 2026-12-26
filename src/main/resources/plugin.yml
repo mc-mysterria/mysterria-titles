@@ -187,3 +187,12 @@ permissions:
   mysterria.titles.title.thursdays_thunder:
     description: Marks that a player holds the Thursday's Thunder title
     default: false
+  mysterria.titles.title.beloved_fantasia:
+    description: Marks that a player holds the Beloved Fantasia title
+    default: false
+  mysterria.titles.title.the_serpent_of_destiny:
+    description: Marks that a player holds the The Serpent Of Destiny title
+    default: false
+  mysterria.titles.title.crown_of_filth:
+    description: Marks that a player holds the Crown of Filth title
+    default: false

@@ -44,7 +44,6 @@ public class HungerDrainReductionBuff extends TitleBuff implements Listener {
         if (multiplier == 1.0) return;
 
         int deficit = current - incoming;
-        int reduced = (int) Math.round(deficit / multiplier);
-        event.setFoodLevel(current - reduced);
+        event.setFoodLevel(current - roll(deficit / multiplier));
     }
 }

@@ -44,8 +44,8 @@ public class FishingLuckBoostBuff extends TitleBuff implements Listener {
         if (multiplier == 1.0) return;
 
         ItemStack stack = caughtItem.getItemStack();
-        int boosted = (int) Math.round(stack.getAmount() * multiplier);
-        stack.setAmount(Math.min(stack.getMaxStackSize(), Math.max(stack.getAmount(), boosted)));
+        if (!canAddExtra(stack)) return;
+        add(stack, roll(stack.getAmount() * (multiplier - 1.0)));
         caughtItem.setItemStack(stack);
     }
 }
