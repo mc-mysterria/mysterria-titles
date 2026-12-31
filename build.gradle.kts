@@ -44,6 +44,7 @@ repositories {
 dependencies {
     compileOnly("io.papermc.paper:paper-api:26.4.build.+")
 
+    implementation(project(":api"))
     implementation("dev.rollczi:litecommands-bukkit:3.10.9")
     implementation("xyz.xenondevs.invui:invui:2.6.0")
 

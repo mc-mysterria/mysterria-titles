@@ -1,7 +1,6 @@
 .claude
 .gradle
 .idea
-/api
 /examples
 /run
-/build
+build/
